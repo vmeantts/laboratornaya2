@@ -1,3 +1,5 @@
+// Лабораторная работа №2
+
 package org.example;
 
 public class Main {
